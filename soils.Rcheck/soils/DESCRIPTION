@@ -1,0 +1,26 @@
+Package: soils
+Title: Tools for Soil Data in Agricultural Research
+Version: 0.1.0
+Authors@R: 
+    person(given = "Julian",
+           family = "Siebert",
+           email = "juliansiebertdata@users.noreply.github.com",
+           role = c("aut", "cre"),
+           comment = c(ORCID = ""))
+Description: Utilities to clean, standardize, and analyze soil data for agricultural research. 
+    Includes helpers for unit conversions (percent, g/kg), bulk density and porosity calculations,
+    water content conversions (gravimetric/volumetric), and validation of sand/silt/clay fractions.
+License: MIT + file LICENSE
+URL: https://github.com/juliansiebertdata/soils
+BugReports: https://github.com/juliansiebertdata/soils/issues
+Depends: R (>= 4.1)
+Imports:
+Suggests: roxygen2
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+NeedsCompilation: no
+Packaged: 2025-11-12 14:09:09 UTC; Julian Siebert
+Author: Julian Siebert [aut, cre]
+Maintainer: Julian Siebert <juliansiebertdata@users.noreply.github.com>
+Built: R 4.5.2; ; 2025-11-12 14:09:28 UTC; windows

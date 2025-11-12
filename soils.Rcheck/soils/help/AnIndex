@@ -1,0 +1,7 @@
+bulk_density_core	bulk_density_core
+gkg_to_pct	pct_to_gkg
+grav_to_vol	grav_to_vol
+pct_to_gkg	pct_to_gkg
+porosity	bulk_density_core
+validate_texture	validate_texture
+vol_to_grav	vol_to_grav
